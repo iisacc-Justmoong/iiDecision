@@ -64,13 +64,11 @@ ctest --test-dir build/gpu-adapter --output-on-failure
 1·65·3·1025·17·259행을 순서대로 처리해 버퍼 재사용과 정확한 마스크를 검증한다.
 CPU 대체 실행은 0행이어야 하며 기존 정밀도·희소 확률·동률 검증도 유지한다.
 
-| 경로 | 실행 구현 | 장치와 플랫폼 범위 |
-| --- | --- | --- |
-| Metal | MSL 정수 compute kernel, 버퍼 업로드·dispatch·완료 확인·읽기 | macOS의 발견한 모든 Metal 장치, iOS의 기본 Metal 장치 |
-| MLX C++ | GPU stream에서 uint32 `equal`과 행별 `all`, 명시적 `eval` | 설치된 MLX가 제공하는 Metal 또는 CUDA GPU 전체 |
-| OpenCL 1.2+ | 정수 kernel 빌드, 모든 플랫폼·장치 열거, queue 실행·동기 읽기 | macOS, Windows, Linux와 지원되는 임베디드 드라이버 |
-| Vulkan 1.1+ | SPIR-V 정수 compute pipeline, descriptor·buffer·fence·호스트 읽기 | Windows, Linux, Android, MoltenVK를 설치한 Apple 플랫폼 |
-| C++23 CPU | 정확한 uint32 비교 | 위 SDK가 없는 플랫폼을 포함한 C++23 대상 |
+- 경로: Metal; 실행 구현: MSL 정수 compute kernel, 버퍼 업로드·dispatch·완료 확인·읽기; 장치와 플랫폼 범위: macOS의 발견한 모든 Metal 장치, iOS의 기본 Metal 장치
+- 경로: MLX C++; 실행 구현: GPU stream에서 uint32 `equal`과 행별 `all`, 명시적 `eval`; 장치와 플랫폼 범위: 설치된 MLX가 제공하는 Metal 또는 CUDA GPU 전체
+- 경로: OpenCL 1.2+; 실행 구현: 정수 kernel 빌드, 모든 플랫폼·장치 열거, queue 실행·동기 읽기; 장치와 플랫폼 범위: macOS, Windows, Linux와 지원되는 임베디드 드라이버
+- 경로: Vulkan 1.1+; 실행 구현: SPIR-V 정수 compute pipeline, descriptor·buffer·fence·호스트 읽기; 장치와 플랫폼 범위: Windows, Linux, Android, MoltenVK를 설치한 Apple 플랫폼
+- 경로: C++23 CPU; 실행 구현: 정확한 uint32 비교; 장치와 플랫폼 범위: 위 SDK가 없는 플랫폼을 포함한 C++23 대상
 
 MLX의 공식 설치 문서는 Metal 및 CUDA 빌드 경로를 제공한다.
 [MLX 공식 문서](https://ml-explore.github.io/mlx/build/html/install.html).
