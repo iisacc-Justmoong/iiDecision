@@ -1,6 +1,7 @@
 cmake_minimum_required(VERSION 3.31)
 project(iiDecision VERSION 0.0.5 LANGUAGES CXX)
 set(iiDecision_SPDX_LICENSE "Apache-2.0")
+include(./cmake/ModuleImports.cmake)
 
 include(GNUInstallDirs)
 include(CMakePackageConfigHelpers)

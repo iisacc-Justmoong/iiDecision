@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/Acceleration.md",
-    "sha256": "2ca2edc02e895c496de98ced2c3cbdc933521a3223b522a977ad72c0a3f10cd0",
-    "bytes": 10035,
-    "line_count": 154,
+    "sha256": "43779002011bda8ba999fe7e265c314c69d16bdabaff2d54c950538f933e03a4",
+    "bytes": 10194,
+    "line_count": 152,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -272,69 +272,64 @@
     },
     {
       "id": "b000031",
-      "kind": "table",
       "start_line": 67,
-      "end_line": 73,
-      "raw": "| 경로 | 실행 구현 | 장치와 플랫폼 범위 |\n| --- | --- | --- |\n| Metal | MSL 정수 compute kernel, 버퍼 업로드·dispatch·완료 확인·읽기 | macOS의 발견한 모든 Metal 장치, iOS의 기본 Metal 장치 |\n| MLX C++ | GPU stream에서 uint32 `equal`과 행별 `all`, 명시적 `eval` | 설치된 MLX가 제공하는 Metal 또는 CUDA GPU 전체 |\n| OpenCL 1.2+ | 정수 kernel 빌드, 모든 플랫폼·장치 열거, queue 실행·동기 읽기 | macOS, Windows, Linux와 지원되는 임베디드 드라이버 |\n| Vulkan 1.1+ | SPIR-V 정수 compute pipeline, descriptor·buffer·fence·호스트 읽기 | Windows, Linux, Android, MoltenVK를 설치한 Apple 플랫폼 |\n| C++23 CPU | 정확한 uint32 비교 | 위 SDK가 없는 플랫폼을 포함한 C++23 대상 |\n",
-      "columns": [
-        "경로",
-        "실행 구현",
-        "장치와 플랫폼 범위"
-      ],
-      "rows": [
-        [
-          "Metal",
-          "MSL 정수 compute kernel, 버퍼 업로드·dispatch·완료 확인·읽기",
-          "macOS의 발견한 모든 Metal 장치, iOS의 기본 Metal 장치"
-        ],
-        [
-          "MLX C++",
-          "GPU stream에서 uint32 `equal`과 행별 `all`, 명시적 `eval`",
-          "설치된 MLX가 제공하는 Metal 또는 CUDA GPU 전체"
-        ],
-        [
-          "OpenCL 1.2+",
-          "정수 kernel 빌드, 모든 플랫폼·장치 열거, queue 실행·동기 읽기",
-          "macOS, Windows, Linux와 지원되는 임베디드 드라이버"
-        ],
-        [
-          "Vulkan 1.1+",
-          "SPIR-V 정수 compute pipeline, descriptor·buffer·fence·호스트 읽기",
-          "Windows, Linux, Android, MoltenVK를 설치한 Apple 플랫폼"
-        ],
-        [
-          "C++23 CPU",
-          "정확한 uint32 비교",
-          "위 SDK가 없는 플랫폼을 포함한 C++23 대상"
-        ]
+      "end_line": 71,
+      "raw": "- 경로: Metal; 실행 구현: MSL 정수 compute kernel, 버퍼 업로드·dispatch·완료 확인·읽기; 장치와 플랫폼 범위: macOS의 발견한 모든 Metal 장치, iOS의 기본 Metal 장치\n- 경로: MLX C++; 실행 구현: GPU stream에서 uint32 `equal`과 행별 `all`, 명시적 `eval`; 장치와 플랫폼 범위: 설치된 MLX가 제공하는 Metal 또는 CUDA GPU 전체\n- 경로: OpenCL 1.2+; 실행 구현: 정수 kernel 빌드, 모든 플랫폼·장치 열거, queue 실행·동기 읽기; 장치와 플랫폼 범위: macOS, Windows, Linux와 지원되는 임베디드 드라이버\n- 경로: Vulkan 1.1+; 실행 구현: SPIR-V 정수 compute pipeline, descriptor·buffer·fence·호스트 읽기; 장치와 플랫폼 범위: Windows, Linux, Android, MoltenVK를 설치한 Apple 플랫폼\n- 경로: C++23 CPU; 실행 구현: 정확한 uint32 비교; 장치와 플랫폼 범위: 위 SDK가 없는 플랫폼을 포함한 C++23 대상\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "경로: Metal; 실행 구현: MSL 정수 compute kernel, 버퍼 업로드·dispatch·완료 확인·읽기; 장치와 플랫폼 범위: macOS의 발견한 모든 Metal 장치, iOS의 기본 Metal 장치",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "경로: MLX C++; 실행 구현: GPU stream에서 uint32 `equal`과 행별 `all`, 명시적 `eval`; 장치와 플랫폼 범위: 설치된 MLX가 제공하는 Metal 또는 CUDA GPU 전체",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "경로: OpenCL 1.2+; 실행 구현: 정수 kernel 빌드, 모든 플랫폼·장치 열거, queue 실행·동기 읽기; 장치와 플랫폼 범위: macOS, Windows, Linux와 지원되는 임베디드 드라이버",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "경로: Vulkan 1.1+; 실행 구현: SPIR-V 정수 compute pipeline, descriptor·buffer·fence·호스트 읽기; 장치와 플랫폼 범위: Windows, Linux, Android, MoltenVK를 설치한 Apple 플랫폼",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "경로: C++23 CPU; 실행 구현: 정확한 uint32 비교; 장치와 플랫폼 범위: 위 SDK가 없는 플랫폼을 포함한 C++23 대상",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000032",
       "kind": "blank",
-      "start_line": 74,
-      "end_line": 74,
+      "start_line": 72,
+      "end_line": 72,
       "raw": "\n"
     },
     {
       "id": "b000033",
       "kind": "paragraph",
-      "start_line": 75,
-      "end_line": 79,
+      "start_line": 73,
+      "end_line": 77,
       "raw": "MLX의 공식 설치 문서는 Metal 및 CUDA 빌드 경로를 제공한다.\n[MLX 공식 문서](https://ml-explore.github.io/mlx/build/html/install.html).\nOpenCL과 Vulkan의 실행·동기화 계약은 Khronos 규격에 따른다.\n[OpenCL API](https://registry.khronos.org/OpenCL/specs/unified/html/OpenCL_API.html),\n[Vulkan 명세](https://registry.khronos.org/vulkan/specs/latest/html/vkspec.html).\n"
     },
     {
       "id": "b000034",
       "kind": "blank",
-      "start_line": 80,
-      "end_line": 80,
+      "start_line": 78,
+      "end_line": 78,
       "raw": "\n"
     },
     {
       "id": "b000035",
       "kind": "heading",
-      "start_line": 81,
-      "end_line": 81,
+      "start_line": 79,
+      "end_line": 79,
       "raw": "## 선택, 동시 실행과 실패 처리\n",
       "level": 2,
       "title": "선택, 동시 실행과 실패 처리"
@@ -342,15 +337,15 @@
     {
       "id": "b000036",
       "kind": "blank",
-      "start_line": 82,
-      "end_line": 82,
+      "start_line": 80,
+      "end_line": 80,
       "raw": "\n"
     },
     {
       "id": "b000037",
       "kind": "fenced_code",
-      "start_line": 83,
-      "end_line": 94,
+      "start_line": 81,
+      "end_line": 92,
       "raw": "```cpp\n#include \"GpuAdapter.h\" // 애플리케이션의 어댑터 소스\nauto metal = iiDecision::gpu_adapter::discover(iiDecision::gpu_adapter::GpuApi::metal);\nauto vulkan = iiDecision::gpu_adapter::discover(iiDecision::gpu_adapter::GpuApi::vulkan);\nmetal.insert(metal.end(), vulkan.begin(), vulkan.end());\niiDecision::AccelerationOptions options;\noptions.mode = iiDecision::ExecutionMode::RequireAccelerators;\noptions.backend_ids = {\"metal/0\"};\nauto hardware = std::make_shared<iiDecision::EvidenceMatcher>(options, metal);\niiDecision::ExactDecisionMaker model(states, hardware);\nconst auto result = model.evaluate(context, candidates);\n```\n",
       "language": "cpp",
       "code": "#include \"GpuAdapter.h\" // 애플리케이션의 어댑터 소스\nauto metal = iiDecision::gpu_adapter::discover(iiDecision::gpu_adapter::GpuApi::metal);\nauto vulkan = iiDecision::gpu_adapter::discover(iiDecision::gpu_adapter::GpuApi::vulkan);\nmetal.insert(metal.end(), vulkan.begin(), vulkan.end());\niiDecision::AccelerationOptions options;\noptions.mode = iiDecision::ExecutionMode::RequireAccelerators;\noptions.backend_ids = {\"metal/0\"};\nauto hardware = std::make_shared<iiDecision::EvidenceMatcher>(options, metal);\niiDecision::ExactDecisionMaker model(states, hardware);\nconst auto result = model.evaluate(context, candidates);\n",
@@ -359,29 +354,29 @@
     {
       "id": "b000038",
       "kind": "blank",
-      "start_line": 95,
-      "end_line": 95,
+      "start_line": 93,
+      "end_line": 93,
       "raw": "\n"
     },
     {
       "id": "b000039",
       "kind": "paragraph",
-      "start_line": 96,
-      "end_line": 98,
+      "start_line": 94,
+      "end_line": 96,
       "raw": "ID는 `backends()`로 확인한 값을 사용한다. `available`은 장치 또는 제공자를\n발견하였음을 나타내며, 해당 그래프를 실행할 수 있다는 보장은 아니다. SDK가\n빠졌거나 초기화에 실패한 경로도 진단과 함께 반환한다.\n"
     },
     {
       "id": "b000040",
       "kind": "blank",
-      "start_line": 99,
-      "end_line": 99,
+      "start_line": 97,
+      "end_line": 97,
       "raw": "\n"
     },
     {
       "id": "b000041",
       "kind": "list",
-      "start_line": 100,
-      "end_line": 104,
+      "start_line": 98,
+      "end_line": 102,
       "raw": "- `CpuOnly`: 네이티브 가속 초기화 없이 CPU로 계산한다.\n- `PreferAccelerators`: 기본값이다. 발견한 CPU 외의 모든 실행 경로를 선택한다.\n  `backend_ids`를 지정하면 그 목록만 선택한다. 실패한 구간만 CPU로 계산한다.\n- `RequireAccelerators`: 선택 경로의 실패나 가속기 부재가 오류가 된다.\n  명시적으로 CPU를 선택하여 이 조건을 우회할 수 없다.\n",
       "items": [
         {
@@ -404,57 +399,57 @@
     {
       "id": "b000042",
       "kind": "blank",
-      "start_line": 105,
-      "end_line": 105,
+      "start_line": 103,
+      "end_line": 103,
       "raw": "\n"
     },
     {
       "id": "b000043",
       "kind": "paragraph",
-      "start_line": 106,
-      "end_line": 109,
+      "start_line": 104,
+      "end_line": 107,
       "raw": "선택 경로들에 연속 상태 구간을 균등 분배하고 `std::async`로 실행한다. 행보다\n경로가 많으면 앞의 경로부터 행 수만큼만 사용한다. 같은 물리 GPU에 Metal·MLX·\nOpenCL·Vulkan 경로를 함께 실행하면 동일 하드웨어를 공유하므로 병렬 속도 향상을\n보장하지 않는다. 원하는 경로만 지정하여 물리 장치 중복과 초기화 비용을 조정한다.\n"
     },
     {
       "id": "b000044",
       "kind": "blank",
-      "start_line": 110,
-      "end_line": 110,
+      "start_line": 108,
+      "end_line": 108,
       "raw": "\n"
     },
     {
       "id": "b000045",
       "kind": "paragraph",
-      "start_line": 111,
-      "end_line": 114,
+      "start_line": 109,
+      "end_line": 112,
       "raw": "`ExecutionRecord`에는 경로 ID·시작 행·행 수·완료 여부·실패 원인을 기록한다.\n기본 모드의 CPU 대체 실행은 별도 `cpu` 기록과 `cpu_rows`로 확인한다. 빈 증거는\n모든 상태가 일치하는 항등 연산이므로 장치를 실행하지 않으며 엄격 모드에서도\n유효하다. 빈 배치는 실행 기록 없이 빈 마스크를 반환한다.\n"
     },
     {
       "id": "b000046",
       "kind": "blank",
-      "start_line": 115,
-      "end_line": 115,
+      "start_line": 113,
+      "end_line": 113,
       "raw": "\n"
     },
     {
       "id": "b000047",
       "kind": "paragraph",
-      "start_line": 116,
-      "end_line": 120,
+      "start_line": 114,
+      "end_line": 118,
       "raw": "각 `EvidenceMatcher` 인스턴스는 공유 구현으로 복사할 수 있다. 같은 인스턴스의\n백엔드 호출은 잠금으로 직렬화하고 서로 다른 백엔드의 구간은 동시에 실행한다.\nMLX의 lazy graph·stream 작업은 MLX 전역 잠금으로 보호한다. 추가로 전달한\n사용자 백엔드를 서로 다른 matcher에 공유하면 그 백엔드의 동시 호출 안전성은\n구현자가 보장해야 한다. 외부 백엔드는 입력 span을 반환 이후에 보관해서는 안 된다.\n"
     },
     {
       "id": "b000048",
       "kind": "blank",
-      "start_line": 121,
-      "end_line": 121,
+      "start_line": 119,
+      "end_line": 119,
       "raw": "\n"
     },
     {
       "id": "b000049",
       "kind": "heading",
-      "start_line": 122,
-      "end_line": 122,
+      "start_line": 120,
+      "end_line": 120,
       "raw": "## 빌드와 의존성\n",
       "level": 2,
       "title": "빌드와 의존성"
@@ -462,29 +457,29 @@
     {
       "id": "b000050",
       "kind": "blank",
-      "start_line": 123,
-      "end_line": 123,
+      "start_line": 121,
+      "end_line": 121,
       "raw": "\n"
     },
     {
       "id": "b000051",
       "kind": "paragraph",
-      "start_line": 124,
-      "end_line": 126,
+      "start_line": 122,
+      "end_line": 124,
       "raw": "`IIDECISION_MLX`, `IIDECISION_OPENCL`은\n`AUTO`, `ON`, `OFF`를 지원한다. `ON`은 필요한 네이티브 SDK가 없으면 구성 오류를\n반환한다. ONNX 제공자·플러그인 설정과 다운로드 도구는 폐기하였다.\n"
     },
     {
       "id": "b000052",
       "kind": "blank",
-      "start_line": 127,
-      "end_line": 127,
+      "start_line": 125,
+      "end_line": 125,
       "raw": "\n"
     },
     {
       "id": "b000053",
       "kind": "fenced_code",
-      "start_line": 128,
-      "end_line": 132,
+      "start_line": 126,
+      "end_line": 130,
       "raw": "```sh\ncmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DMLX_DIR=/path/to/mlx/share/cmake/MLX\ncmake --build build --parallel 2\nctest --test-dir build --output-on-failure\n```\n",
       "language": "sh",
       "code": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DMLX_DIR=/path/to/mlx/share/cmake/MLX\ncmake --build build --parallel 2\nctest --test-dir build --output-on-failure\n",
@@ -493,29 +488,29 @@
     {
       "id": "b000054",
       "kind": "blank",
-      "start_line": 133,
-      "end_line": 133,
+      "start_line": 131,
+      "end_line": 131,
       "raw": "\n"
     },
     {
       "id": "b000055",
       "kind": "paragraph",
-      "start_line": 134,
-      "end_line": 136,
+      "start_line": 132,
+      "end_line": 134,
       "raw": "Metal·Vulkan 경로는 앱 어댑터가 iiGPU의 장치·버퍼·명령 인터페이스를 사용한다. 여러 SDK를\n함께 소비할 때 같은 MLX 패키지를 선택하고, 명시적으로 선택한 라이브러리와\n실제로 로딩한 파일의 일치를 확인한다. CPU 확률 계산과 장치 실행 증거는 구분한다.\n"
     },
     {
       "id": "b000056",
       "kind": "blank",
-      "start_line": 137,
-      "end_line": 137,
+      "start_line": 135,
+      "end_line": 135,
       "raw": "\n"
     },
     {
       "id": "b000057",
       "kind": "heading",
-      "start_line": 138,
-      "end_line": 138,
+      "start_line": 136,
+      "end_line": 136,
       "raw": "## 검증 범위\n",
       "level": 2,
       "title": "검증 범위"
@@ -523,43 +518,43 @@
     {
       "id": "b000058",
       "kind": "blank",
-      "start_line": 139,
-      "end_line": 139,
+      "start_line": 137,
+      "end_line": 137,
       "raw": "\n"
     },
     {
       "id": "b000059",
       "kind": "paragraph",
-      "start_line": 140,
-      "end_line": 141,
+      "start_line": 138,
+      "end_line": 139,
       "raw": "다음 장치 실행 기록은 어댑터 분리 전의 이력이다. 새 소비자 프로젝트의\n실제 장치 실행은 별도의 검증이며 단독 빌드나 소비자 컴파일만으로 증명하지 않는다.\n"
     },
     {
       "id": "b000060",
       "kind": "blank",
-      "start_line": 142,
-      "end_line": 142,
+      "start_line": 140,
+      "end_line": 140,
       "raw": "\n"
     },
     {
       "id": "b000061",
       "kind": "paragraph",
-      "start_line": 143,
-      "end_line": 146,
+      "start_line": 141,
+      "end_line": 144,
       "raw": "macOS arm64의 Apple M1 Max에서 여섯 경로의 실제 실행과 함께 동시 구간 실행을\n확인하였다. 각 경로는 큰 uint32 ID와 259개 행의 꼬리 구간을 검증하며,\n80개 추론 사례에서 정밀 CPU 결과와 전체 보고서 수치가 동일하였다.\n이는 CoreML 제공자 실행 증거이며 ANE 실행 증거는 아니다.\n"
     },
     {
       "id": "b000062",
       "kind": "blank",
-      "start_line": 147,
-      "end_line": 147,
+      "start_line": 145,
+      "end_line": 145,
       "raw": "\n"
     },
     {
       "id": "b000063",
       "kind": "paragraph",
-      "start_line": 148,
-      "end_line": 154,
+      "start_line": 146,
+      "end_line": 152,
       "raw": "가속 없는 구성, 정적·공유 라이브러리, 설치 소비 프로젝트 및 iOS arm64 Metal\n크로스 빌드를 검증한다. 테스트가 사용할 하드웨어를 찾지 못하면 CTest에\n`Skipped`를 반환하며 성공한 GPU 테스트로 세지 않는다.\nWindows·Linux·Android 및 각 벤더 GPU·NPU의 물리 장치 실행은 현재 머신에서\n확인하지 못하였다. 수동 실행 가능한 `native-build.yml`은 데스크톱 빌드·테스트와\nAndroid·iOS 크로스 빌드를 정의하며, 이번 작업에서 호스팅 실행을 수행하지 않았다.\n최종 구성별 결과는 [검증 문서](Verification.md)에 기록한다.\n"
     }
   ],
@@ -602,7 +597,7 @@
       "level": 2,
       "title": "선택, 동시 실행과 실패 처리",
       "anchor": "선택-동시-실행과-실패-처리",
-      "start_line": 81
+      "start_line": 79
     },
     {
       "block_id": "b000049",
@@ -610,7 +605,7 @@
       "level": 2,
       "title": "빌드와 의존성",
       "anchor": "빌드와-의존성",
-      "start_line": 122
+      "start_line": 120
     },
     {
       "block_id": "b000057",
@@ -618,7 +613,7 @@
       "level": 2,
       "title": "검증 범위",
       "anchor": "검증-범위",
-      "start_line": 138
+      "start_line": 136
     }
   ],
   "indexes": {
@@ -646,21 +641,21 @@
       },
       {
         "block_id": "b000043",
-        "line": 109,
+        "line": 107,
         "text": "보장하지 않는다. 원하는 경로만 지정하여 물리 장치 중복과 초기화 비용을 조정한다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000047",
-        "line": 120,
+        "line": 118,
         "text": "구현자가 보장해야 한다. 외부 백엔드는 입력 span을 반환 이후에 보관해서는 안 된다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000059",
-        "line": 141,
+        "line": 139,
         "text": "실제 장치 실행은 별도의 검증이며 단독 빌드나 소비자 컴파일만으로 증명하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -684,67 +679,31 @@
         "label": "MLX 공식 문서",
         "target": "https://ml-explore.github.io/mlx/build/html/install.html",
         "kind": "external",
-        "line": 76
+        "line": 74
       },
       {
         "block_id": "b000033",
         "label": "OpenCL API",
         "target": "https://registry.khronos.org/OpenCL/specs/unified/html/OpenCL_API.html",
         "kind": "external",
-        "line": 78
+        "line": 76
       },
       {
         "block_id": "b000033",
         "label": "Vulkan 명세",
         "target": "https://registry.khronos.org/vulkan/specs/latest/html/vkspec.html",
         "kind": "external",
-        "line": 79
+        "line": 77
       },
       {
         "block_id": "b000063",
         "label": "검증 문서",
         "target": "Verification.md",
         "kind": "relative",
-        "line": 154
+        "line": 152
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000031",
-        "columns": [
-          "경로",
-          "실행 구현",
-          "장치와 플랫폼 범위"
-        ],
-        "rows": [
-          [
-            "Metal",
-            "MSL 정수 compute kernel, 버퍼 업로드·dispatch·완료 확인·읽기",
-            "macOS의 발견한 모든 Metal 장치, iOS의 기본 Metal 장치"
-          ],
-          [
-            "MLX C++",
-            "GPU stream에서 uint32 `equal`과 행별 `all`, 명시적 `eval`",
-            "설치된 MLX가 제공하는 Metal 또는 CUDA GPU 전체"
-          ],
-          [
-            "OpenCL 1.2+",
-            "정수 kernel 빌드, 모든 플랫폼·장치 열거, queue 실행·동기 읽기",
-            "macOS, Windows, Linux와 지원되는 임베디드 드라이버"
-          ],
-          [
-            "Vulkan 1.1+",
-            "SPIR-V 정수 compute pipeline, descriptor·buffer·fence·호스트 읽기",
-            "Windows, Linux, Android, MoltenVK를 설치한 Apple 플랫폼"
-          ],
-          [
-            "C++23 CPU",
-            "정확한 uint32 비교",
-            "위 SDK가 없는 플랫폼을 포함한 C++23 대상"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",
