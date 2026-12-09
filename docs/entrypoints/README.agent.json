@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "README.md",
-    "sha256": "63eece28312ccbf83bbc2773d9d7dda3ad5ca3917abe61c945fe3ae7abdd3281",
-    "bytes": 9723,
-    "line_count": 170,
+    "sha256": "015de4bd88e1733527077478c3c23abfb9f95adfe9b789112cc24038b428f719",
+    "bytes": 10087,
+    "line_count": 180,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -91,95 +91,102 @@
       "id": "b000010",
       "kind": "blank",
       "start_line": 20,
-      "end_line": 21,
-      "raw": "\n\n"
+      "end_line": 20,
+      "raw": "\n"
     },
     {
       "id": "b000011",
+      "kind": "blank",
+      "start_line": 21,
+      "end_line": 21,
+      "raw": "\n"
+    },
+    {
+      "id": "b000012",
       "kind": "paragraph",
       "start_line": 22,
       "end_line": 22,
       "raw": "A C++23 decision-making library that takes a Context and multiple Candidates and returns one Decision. Consumers request a decision through the `IDecisionMaker` contract. The core types do not depend on a particular game, NPC, or task system.\n"
     },
     {
-      "id": "b000012",
+      "id": "b000013",
       "kind": "blank",
       "start_line": 23,
       "end_line": 23,
       "raw": "\n"
     },
     {
-      "id": "b000013",
+      "id": "b000014",
       "kind": "paragraph",
       "start_line": 24,
       "end_line": 24,
       "raw": "**The product's purpose is precise probability calculation, with priority over fast responses.** It exhaustively calculates finite joint states without assuming that correlations are independent or arbitrarily excluding states with small probabilities. Numerical stability and verifiability take priority over throughput and latency.\n"
     },
     {
-      "id": "b000014",
+      "id": "b000015",
       "kind": "blank",
       "start_line": 25,
       "end_line": 25,
       "raw": "\n"
     },
     {
-      "id": "b000015",
+      "id": "b000016",
       "kind": "paragraph",
       "start_line": 26,
       "end_line": 26,
       "raw": "The minimal `IDecisionMaker`, `Candidate`, and `Decision` contracts are retained. Categorical observations have been added to `Context`, and an empty `Context{}` is also valid. `FirstCandidateDecisionMaker` returns the first candidate, while `ExactDecisionMaker` calculates conditional probabilities given the observed evidence. It uses a C++23 core and optional native acceleration SDKs. There is no Qt dependency.\n"
     },
     {
-      "id": "b000016",
+      "id": "b000017",
       "kind": "blank",
       "start_line": 27,
       "end_line": 27,
       "raw": "\n"
     },
     {
-      "id": "b000017",
+      "id": "b000018",
       "kind": "paragraph",
       "start_line": 28,
       "end_line": 28,
       "raw": "**Multiple available accelerators are used together within the bounds of preserving precision.** Direct execution paths for Metal, MLX, OpenCL, and Vulkan are available when their native SDKs are configured. Categorical evidence comparisons run on the device, while log-mass summation, conditional probabilities, and entropy retain the existing `long double` calculations. The number of devices and providers is not limited to one per platform. The actual execution path and CPU fallback execution are recorded in the report.\n"
     },
     {
-      "id": "b000018",
+      "id": "b000019",
       "kind": "blank",
       "start_line": 29,
       "end_line": 29,
       "raw": "\n"
     },
     {
-      "id": "b000019",
+      "id": "b000020",
       "kind": "html",
       "start_line": 30,
       "end_line": 30,
       "raw": "<a id=\"10줄-사용-예제\"></a>\n"
     },
     {
-      "id": "b000020",
+      "id": "b000021",
       "kind": "blank",
       "start_line": 31,
       "end_line": 31,
       "raw": "\n"
     },
     {
-      "id": "b000021",
+      "id": "b000022",
       "kind": "paragraph",
       "start_line": 32,
       "end_line": 38,
       "raw": "The default build includes the module and tests. Enable the optional example\nexecutables with `-DIIDECISION_BUILD_EXAMPLES=ON`.\nTest reports use disposable resource workspaces, and retained legacy dependency\npaths are linked to `resources/`; see [BuildLayout.md](docs/BuildLayout.md).\nOn Unix, `./install.sh` builds into `build/` and installs to\n`~/.local/SDK/iiDecision`; set `IIDECISION_INSTALL_PREFIX` to change the\ndestination. Hardware device checks require `IIDECISION_VALIDATE_DEVICES=1`.\n"
     },
     {
-      "id": "b000022",
+      "id": "b000023",
       "kind": "blank",
       "start_line": 39,
       "end_line": 39,
       "raw": "\n"
     },
     {
-      "id": "b000023",
+      "id": "b000024",
       "kind": "heading",
       "start_line": 40,
       "end_line": 40,
@@ -188,28 +195,28 @@
       "title": "10-line usage example"
     },
     {
-      "id": "b000024",
+      "id": "b000025",
       "kind": "blank",
       "start_line": 41,
       "end_line": 41,
       "raw": "\n"
     },
     {
-      "id": "b000025",
+      "id": "b000026",
       "kind": "paragraph",
       "start_line": 42,
       "end_line": 42,
       "raw": "The code below is identical to the [executable example](examples/first_candidate.cpp)and prints `A`.\n"
     },
     {
-      "id": "b000026",
+      "id": "b000027",
       "kind": "blank",
       "start_line": 43,
       "end_line": 43,
       "raw": "\n"
     },
     {
-      "id": "b000027",
+      "id": "b000028",
       "kind": "fenced_code",
       "start_line": 44,
       "end_line": 55,
@@ -219,28 +226,28 @@
       "closed": true
     },
     {
-      "id": "b000028",
+      "id": "b000029",
       "kind": "blank",
       "start_line": 56,
       "end_line": 56,
       "raw": "\n"
     },
     {
-      "id": "b000029",
+      "id": "b000030",
       "kind": "html",
       "start_line": 57,
       "end_line": 57,
       "raw": "<a id=\"빌드와-테스트\"></a>\n"
     },
     {
-      "id": "b000030",
+      "id": "b000031",
       "kind": "blank",
       "start_line": 58,
       "end_line": 58,
       "raw": "\n"
     },
     {
-      "id": "b000031",
+      "id": "b000032",
       "kind": "heading",
       "start_line": 59,
       "end_line": 59,
@@ -249,14 +256,14 @@
       "title": "Build and tests"
     },
     {
-      "id": "b000032",
+      "id": "b000033",
       "kind": "blank",
       "start_line": 60,
       "end_line": 60,
       "raw": "\n"
     },
     {
-      "id": "b000033",
+      "id": "b000034",
       "kind": "fenced_code",
       "start_line": 61,
       "end_line": 65,
@@ -266,42 +273,42 @@
       "closed": true
     },
     {
-      "id": "b000034",
+      "id": "b000035",
       "kind": "blank",
       "start_line": 66,
       "end_line": 66,
       "raw": "\n"
     },
     {
-      "id": "b000035",
+      "id": "b000036",
       "kind": "paragraph",
       "start_line": 67,
       "end_line": 67,
       "raw": "Build artifacts are placed in `build/`. The tests include verification against independent 90-digit reference values using the standard `decimal` module in Python 3. Python is not a runtime dependency of the library. A static library is the default; a shared library can be built with `BUILD_SHARED_LIBS=ON`.\n"
     },
     {
-      "id": "b000036",
+      "id": "b000037",
       "kind": "blank",
       "start_line": 68,
       "end_line": 68,
       "raw": "\n"
     },
     {
-      "id": "b000037",
+      "id": "b000038",
       "kind": "html",
       "start_line": 69,
       "end_line": 69,
       "raw": "<a id=\"cmake-패키지-사용\"></a>\n"
     },
     {
-      "id": "b000038",
+      "id": "b000039",
       "kind": "blank",
       "start_line": 70,
       "end_line": 70,
       "raw": "\n"
     },
     {
-      "id": "b000039",
+      "id": "b000040",
       "kind": "heading",
       "start_line": 71,
       "end_line": 71,
@@ -310,14 +317,14 @@
       "title": "Using the CMake package"
     },
     {
-      "id": "b000040",
+      "id": "b000041",
       "kind": "blank",
       "start_line": 72,
       "end_line": 72,
       "raw": "\n"
     },
     {
-      "id": "b000041",
+      "id": "b000042",
       "kind": "fenced_code",
       "start_line": 73,
       "end_line": 76,
@@ -327,42 +334,42 @@
       "closed": true
     },
     {
-      "id": "b000042",
+      "id": "b000043",
       "kind": "blank",
       "start_line": 77,
       "end_line": 77,
       "raw": "\n"
     },
     {
-      "id": "b000043",
+      "id": "b000044",
       "kind": "paragraph",
       "start_line": 78,
       "end_line": 78,
       "raw": "The default installation path is `~/.local/SDK/iiDecision` and can be changed with `CMAKE_INSTALL_PREFIX` or `cmake --install build --prefix <path>`. The batch installer at the SDK root automatically discovers this project.\n"
     },
     {
-      "id": "b000044",
+      "id": "b000045",
       "kind": "blank",
       "start_line": 79,
       "end_line": 79,
       "raw": "\n"
     },
     {
-      "id": "b000045",
+      "id": "b000046",
       "kind": "html",
       "start_line": 80,
       "end_line": 80,
       "raw": "<a id=\"확률-계산과-평가\"></a>\n"
     },
     {
-      "id": "b000046",
+      "id": "b000047",
       "kind": "blank",
       "start_line": 81,
       "end_line": 81,
       "raw": "\n"
     },
     {
-      "id": "b000047",
+      "id": "b000048",
       "kind": "heading",
       "start_line": 82,
       "end_line": 82,
@@ -371,28 +378,28 @@
       "title": "Probability calculation and evaluation"
     },
     {
-      "id": "b000048",
+      "id": "b000049",
       "kind": "blank",
       "start_line": 83,
       "end_line": 83,
       "raw": "\n"
     },
     {
-      "id": "b000049",
+      "id": "b000050",
       "kind": "paragraph",
       "start_line": 84,
       "end_line": 84,
       "raw": "The [probability example](examples/probability.cpp)takes the joint states' log weights and observations as input. `ExactDecisionMaker::evaluate` returns all candidates' probabilities and log probabilities, the selection result, the log probability of the evidence, entropy, the normalization residual, and the number of linear-probability underflows. `decide` returns only the selection result from the same calculation through the existing contract.\n"
     },
     {
-      "id": "b000050",
+      "id": "b000051",
       "kind": "blank",
       "start_line": 85,
       "end_line": 85,
       "raw": "\n"
     },
     {
-      "id": "b000051",
+      "id": "b000052",
       "kind": "fenced_code",
       "start_line": 86,
       "end_line": 90,
@@ -402,56 +409,56 @@
       "closed": true
     },
     {
-      "id": "b000052",
+      "id": "b000053",
       "kind": "blank",
       "start_line": 91,
       "end_line": 91,
       "raw": "\n"
     },
     {
-      "id": "b000053",
+      "id": "b000054",
       "kind": "paragraph",
       "start_line": 92,
       "end_line": 92,
       "raw": "`evaluatePredictions` calculates accuracy, log loss, multiclass Brier score, reliability bins, ECE, and per-case scores for evaluation cases with ground-truth answers. Evaluation data separate from the data used for training or threshold adjustment must be used.\n"
     },
     {
-      "id": "b000054",
+      "id": "b000055",
       "kind": "blank",
       "start_line": 93,
       "end_line": 93,
       "raw": "\n"
     },
     {
-      "id": "b000055",
+      "id": "b000056",
       "kind": "paragraph",
       "start_line": 94,
       "end_line": 94,
       "raw": "The term exact in exhaustive calculation refers to the inference algorithm. Numbers are represented in `long double` floating point, and the actual number of mantissa bits on each platform is reported by `probability_mantissa_bits`. This does not mean arbitrary-precision calculation or a guarantee of real-world accuracy. Log probabilities are preserved even when linear probabilities underflow. Distribution concentration and numerical residuals are distinguished from calibration on real data.\n"
     },
     {
-      "id": "b000056",
+      "id": "b000057",
       "kind": "blank",
       "start_line": 95,
       "end_line": 95,
       "raw": "\n"
     },
     {
-      "id": "b000057",
+      "id": "b000058",
       "kind": "html",
       "start_line": 96,
       "end_line": 96,
       "raw": "<a id=\"네이티브-하드웨어-가속\"></a>\n"
     },
     {
-      "id": "b000058",
+      "id": "b000059",
       "kind": "blank",
       "start_line": 97,
       "end_line": 97,
       "raw": "\n"
     },
     {
-      "id": "b000059",
+      "id": "b000060",
       "kind": "heading",
       "start_line": 98,
       "end_line": 98,
@@ -460,14 +467,14 @@
       "title": "Native hardware acceleration"
     },
     {
-      "id": "b000060",
+      "id": "b000061",
       "kind": "blank",
       "start_line": 99,
       "end_line": 99,
       "raw": "\n"
     },
     {
-      "id": "b000061",
+      "id": "b000062",
       "kind": "fenced_code",
       "start_line": 100,
       "end_line": 107,
@@ -477,42 +484,42 @@
       "closed": true
     },
     {
-      "id": "b000062",
+      "id": "b000063",
       "kind": "blank",
       "start_line": 108,
       "end_line": 108,
       "raw": "\n"
     },
     {
-      "id": "b000063",
+      "id": "b000064",
       "kind": "paragraph",
       "start_line": 109,
       "end_line": 110,
       "raw": "By default, state rows are distributed across the discovered accelerators and executed concurrently. Failed ranges are calculated on the CPU, and the causes of failure are recorded. To prohibit CPU fallback execution, use `AccelerationOptions::mode = ExecutionMode::RequireAccelerators`. Accelerator selection, provider options, plugin registration, platform-specific preparation, and verified limitations are described in\nthe [acceleration document](docs/Acceleration.md).\n"
     },
     {
-      "id": "b000064",
+      "id": "b000065",
       "kind": "blank",
       "start_line": 111,
       "end_line": 111,
       "raw": "\n"
     },
     {
-      "id": "b000065",
+      "id": "b000066",
       "kind": "paragraph",
       "start_line": 112,
       "end_line": 116,
       "raw": "The library options `IIDECISION_MLX` and `IIDECISION_OPENCL` accept `AUTO`,\n`ON`, or `OFF`. Existing `IIDECISION_METAL` and `IIDECISION_VULKAN` cache\nsettings no longer enable built-in backends; use the application adapter.\nONNX Runtime support has\nbeen removed. No provider plugins or model runtime are discovered for it.\n"
     },
     {
-      "id": "b000066",
+      "id": "b000067",
       "kind": "blank",
       "start_line": 117,
       "end_line": 117,
       "raw": "\n"
     },
     {
-      "id": "b000067",
+      "id": "b000068",
       "kind": "heading",
       "start_line": 118,
       "end_line": 118,
@@ -521,28 +528,28 @@
       "title": "Retired Laya model backend"
     },
     {
-      "id": "b000068",
+      "id": "b000069",
       "kind": "blank",
       "start_line": 119,
       "end_line": 119,
       "raw": "\n"
     },
     {
-      "id": "b000069",
+      "id": "b000070",
       "kind": "paragraph",
       "start_line": 120,
       "end_line": 123,
       "raw": "The previous learned Laya backend, exporter, downloader, and tokenizer build are\nretired. `LayaDecisionMaker::available()` returns false and constructing a model\nreports an explicit error. Exact probability calculation and the native evidence\ninterfaces remain available. See [the retirement contract](docs/RuntimeRetirement.md).\n"
     },
     {
-      "id": "b000070",
+      "id": "b000071",
       "kind": "blank",
       "start_line": 124,
       "end_line": 124,
       "raw": "\n"
     },
     {
-      "id": "b000071",
+      "id": "b000072",
       "kind": "heading",
       "start_line": 125,
       "end_line": 125,
@@ -551,28 +558,28 @@
       "title": "Evidence-aware RAG decisions"
     },
     {
-      "id": "b000072",
+      "id": "b000073",
       "kind": "blank",
       "start_line": 126,
       "end_line": 126,
       "raw": "\n"
     },
     {
-      "id": "b000073",
+      "id": "b000074",
       "kind": "paragraph",
       "start_line": 127,
       "end_line": 131,
       "raw": "`RagDecisionGate` converts relevance and answerability judgments into `Answer`,\n`RetrySearch`, or `Escalate`. Text and image evidence have separate runtime thresholds.\nAccepted evidence is ranked, merged into unique document/page citations, and bounded\nby a page budget. Reports retain every candidate, rejection reason, and policy revision.\n`run` performs at most one expanded retrieval before escalation.\n"
     },
     {
-      "id": "b000074",
+      "id": "b000075",
       "kind": "blank",
       "start_line": 132,
       "end_line": 132,
       "raw": "\n"
     },
     {
-      "id": "b000075",
+      "id": "b000076",
       "kind": "fenced_code",
       "start_line": 133,
       "end_line": 143,
@@ -582,42 +589,42 @@
       "closed": true
     },
     {
-      "id": "b000076",
+      "id": "b000077",
       "kind": "blank",
       "start_line": 144,
       "end_line": 144,
       "raw": "\n"
     },
     {
-      "id": "b000077",
+      "id": "b000078",
       "kind": "paragraph",
       "start_line": 145,
       "end_line": 148,
       "raw": "The previous learned evidence scorer is retired with the Laya model backend.\n`RagDecisionGate` remains an independent contract for validated evidence supplied\nby supported application components. It performs no implicit model inference.\nSee the [RAG contract and examples](docs/AgenticRag.md).\n"
     },
     {
-      "id": "b000078",
+      "id": "b000079",
       "kind": "blank",
       "start_line": 149,
       "end_line": 149,
       "raw": "\n"
     },
     {
-      "id": "b000079",
+      "id": "b000080",
       "kind": "paragraph",
       "start_line": 150,
       "end_line": 153,
       "raw": "I/O and lifetime rules are defined in the [contract document](docs/Contract.md); formulas and precision policies in\nthe [probability-model document](docs/Probability.md); the review of materials and reasons for adoption in\nthe [research-review document](docs/Research.md); and TDD and package verification in\nthe [verification document](docs/Verification.md).\n"
     },
     {
-      "id": "b000080",
+      "id": "b000081",
       "kind": "blank",
       "start_line": 154,
       "end_line": 154,
       "raw": "\n"
     },
     {
-      "id": "b000081",
+      "id": "b000082",
       "kind": "heading",
       "start_line": 155,
       "end_line": 155,
@@ -626,55 +633,46 @@
       "title": "License"
     },
     {
-      "id": "b000082",
+      "id": "b000083",
       "kind": "blank",
       "start_line": 156,
       "end_line": 156,
       "raw": "\n"
     },
     {
-      "id": "b000083",
+      "id": "b000084",
       "kind": "paragraph",
       "start_line": 157,
       "end_line": 157,
       "raw": "SPDX-License-Identifier: Apache-2.0\n"
     },
     {
-      "id": "b000084",
+      "id": "b000085",
       "kind": "blank",
       "start_line": 158,
       "end_line": 158,
       "raw": "\n"
     },
     {
-      "id": "b000085",
+      "id": "b000086",
       "kind": "paragraph",
       "start_line": 159,
       "end_line": 161,
       "raw": "The original code and documentation in this repository are licensed under the\n[Apache License 2.0](LICENSE). Third-party code, libraries, fonts, tools, and model\nweights retain their respective licenses.\n"
     },
     {
-      "id": "b000086",
+      "id": "b000087",
       "kind": "blank",
       "start_line": 162,
       "end_line": 162,
       "raw": "\n"
     },
     {
-      "id": "b000087",
-      "kind": "html",
+      "kind": "paragraph",
       "start_line": 163,
-      "end_line": 163,
-      "raw": "<!-- workspace-docs:readme:start -->\n"
-    },
-    {
-      "id": "b000088",
-      "kind": "heading",
-      "start_line": 164,
       "end_line": 164,
-      "raw": "## Documentation entry points\n",
-      "level": 2,
-      "title": "Documentation entry points"
+      "raw": "The copyright notice and attribution are in [NOTICE](NOTICE).\nThe Korean license guide is [docs/License.md](docs/License.md).\n",
+      "id": "b000088"
     },
     {
       "id": "b000089",
@@ -685,9 +683,32 @@
     },
     {
       "id": "b000090",
-      "kind": "list",
+      "kind": "html",
       "start_line": 166,
-      "end_line": 169,
+      "end_line": 166,
+      "raw": "<!-- workspace-docs:readme:start -->\n"
+    },
+    {
+      "id": "b000091",
+      "kind": "heading",
+      "start_line": 167,
+      "end_line": 167,
+      "raw": "## Documentation entry points\n",
+      "level": 2,
+      "title": "Documentation entry points"
+    },
+    {
+      "id": "b000092",
+      "kind": "blank",
+      "start_line": 168,
+      "end_line": 168,
+      "raw": "\n"
+    },
+    {
+      "id": "b000093",
+      "kind": "list",
+      "start_line": 169,
+      "end_line": 172,
       "raw": "- Human overview: this English `README.md`.\n- Agent instructions: [AGENT.md](AGENT.md).\n- Human documentation: [documentation index](docs/README.md).\n- Structured agent documentation: [agent index](docs/agent-index.json).\n",
       "items": [
         {
@@ -713,11 +734,69 @@
       ]
     },
     {
-      "id": "b000091",
+      "id": "b000094",
       "kind": "html",
-      "start_line": 170,
-      "end_line": 170,
+      "start_line": 173,
+      "end_line": 173,
       "raw": "<!-- workspace-docs:readme:end -->\n"
+    },
+    {
+      "id": "b000095",
+      "kind": "blank",
+      "start_line": 174,
+      "end_line": 174,
+      "raw": "\n"
+    },
+    {
+      "kind": "thematic_break",
+      "start_line": 175,
+      "end_line": 175,
+      "raw": "---\n",
+      "id": "b000096"
+    },
+    {
+      "kind": "paragraph",
+      "start_line": 176,
+      "end_line": 176,
+      "raw": "수정: Codex (GPT-6) · 2026-12-09 22:12 KST · Apache-2.0 고지와 제품 라이선스 범위 정리\n",
+      "id": "b000097"
+    },
+    {
+      "id": "b000098",
+      "kind": "blank",
+      "start_line": 177,
+      "end_line": 177,
+      "raw": "\n"
+    },
+    {
+      "kind": "heading",
+      "start_line": 178,
+      "end_line": 178,
+      "raw": "## 작성·변경 기록\n",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "id": "b000099"
+    },
+    {
+      "id": "b000100",
+      "kind": "blank",
+      "start_line": 179,
+      "end_line": 179,
+      "raw": "\n"
+    },
+    {
+      "kind": "list",
+      "start_line": 180,
+      "end_line": 180,
+      "raw": "- 변경: Codex | 2026-12-09T22:12:46+09:00 | Apache-2.0 고지와 제품 라이선스 범위 정리\n",
+      "items": [
+        {
+          "marker": "-",
+          "text": "변경: Codex | 2026-12-09T22:12:46+09:00 | Apache-2.0 고지와 제품 라이선스 범위 정리",
+          "checked": null
+        }
+      ],
+      "id": "b000101"
     }
   ],
   "outline": [
@@ -730,7 +809,7 @@
       "start_line": 1
     },
     {
-      "block_id": "b000023",
+      "block_id": "b000024",
       "parent_id": "b000001",
       "level": 2,
       "title": "10-line usage example",
@@ -738,7 +817,7 @@
       "start_line": 40
     },
     {
-      "block_id": "b000031",
+      "block_id": "b000032",
       "parent_id": "b000001",
       "level": 2,
       "title": "Build and tests",
@@ -746,7 +825,7 @@
       "start_line": 59
     },
     {
-      "block_id": "b000039",
+      "block_id": "b000040",
       "parent_id": "b000001",
       "level": 2,
       "title": "Using the CMake package",
@@ -754,7 +833,7 @@
       "start_line": 71
     },
     {
-      "block_id": "b000047",
+      "block_id": "b000048",
       "parent_id": "b000001",
       "level": 2,
       "title": "Probability calculation and evaluation",
@@ -762,7 +841,7 @@
       "start_line": 82
     },
     {
-      "block_id": "b000059",
+      "block_id": "b000060",
       "parent_id": "b000001",
       "level": 2,
       "title": "Native hardware acceleration",
@@ -770,7 +849,7 @@
       "start_line": 98
     },
     {
-      "block_id": "b000067",
+      "block_id": "b000068",
       "parent_id": "b000001",
       "level": 2,
       "title": "Retired Laya model backend",
@@ -778,7 +857,7 @@
       "start_line": 118
     },
     {
-      "block_id": "b000071",
+      "block_id": "b000072",
       "parent_id": "b000001",
       "level": 2,
       "title": "Evidence-aware RAG decisions",
@@ -786,7 +865,7 @@
       "start_line": 125
     },
     {
-      "block_id": "b000081",
+      "block_id": "b000082",
       "parent_id": "b000001",
       "level": 2,
       "title": "License",
@@ -794,12 +873,20 @@
       "start_line": 155
     },
     {
-      "block_id": "b000088",
+      "block_id": "b000091",
       "parent_id": "b000001",
       "level": 2,
       "title": "Documentation entry points",
       "anchor": "documentation-entry-points",
-      "start_line": 164
+      "start_line": 167
+    },
+    {
+      "block_id": "b000099",
+      "parent_id": "b000001",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "anchor": "작성변경-기록",
+      "start_line": 178
     }
   ],
   "indexes": {
@@ -812,14 +899,21 @@
         "context": "paragraph"
       },
       {
-        "block_id": "b000011",
+        "block_id": "b000012",
         "line": 22,
         "text": "A C++23 decision-making library that takes a Context and multiple Candidates and returns one Decision. Consumers request a decision through the `IDecisionMaker` contract. The core types do not depend on a particular game, NPC, or task system.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
-        "block_id": "b000053",
+        "block_id": "b000050",
+        "line": 84,
+        "text": "The [probability example](examples/probability.cpp)takes the joint states' log weights and observations as input. `ExactDecisionMaker::evaluate` returns all candidates' probabilities and log probabilities, the selection result, the log probability of the evidence, entropy, the normalization residual, and the number of linear-probability underflows. `decide` returns only the selection result from the same calculation through the existing contract.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000054",
         "line": 92,
         "text": "`evaluatePredictions` calculates accuracy, log loss, multiclass Brier score, reliability bins, ECE, and per-case scores for evaluation cases with ground-truth answers. Evaluation data separate from the data used for training or threshold adjustment must be used.",
         "basis": "lexical_match",
@@ -828,7 +922,7 @@
     ],
     "commands": [
       {
-        "block_id": "b000033",
+        "block_id": "b000034",
         "language": "sh",
         "code": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON\ncmake --build build --parallel 2\nctest --test-dir build --output-on-failure\n"
       }
@@ -856,108 +950,122 @@
         "line": 15
       },
       {
-        "block_id": "b000021",
+        "block_id": "b000022",
         "label": "BuildLayout.md",
         "target": "docs/BuildLayout.md",
         "kind": "relative",
         "line": 35
       },
       {
-        "block_id": "b000025",
+        "block_id": "b000026",
         "label": "executable example",
         "target": "examples/first_candidate.cpp",
         "kind": "relative",
         "line": 42
       },
       {
-        "block_id": "b000049",
+        "block_id": "b000050",
         "label": "probability example",
         "target": "examples/probability.cpp",
         "kind": "relative",
         "line": 84
       },
       {
-        "block_id": "b000063",
+        "block_id": "b000064",
         "label": "acceleration document",
         "target": "docs/Acceleration.md",
         "kind": "relative",
         "line": 110
       },
       {
-        "block_id": "b000069",
+        "block_id": "b000070",
         "label": "the retirement contract",
         "target": "docs/RuntimeRetirement.md",
         "kind": "relative",
         "line": 123
       },
       {
-        "block_id": "b000077",
+        "block_id": "b000078",
         "label": "RAG contract and examples",
         "target": "docs/AgenticRag.md",
         "kind": "relative",
         "line": 148
       },
       {
-        "block_id": "b000079",
+        "block_id": "b000080",
         "label": "contract document",
         "target": "docs/Contract.md",
         "kind": "relative",
         "line": 150
       },
       {
-        "block_id": "b000079",
+        "block_id": "b000080",
         "label": "probability-model document",
         "target": "docs/Probability.md",
         "kind": "relative",
         "line": 151
       },
       {
-        "block_id": "b000079",
+        "block_id": "b000080",
         "label": "research-review document",
         "target": "docs/Research.md",
         "kind": "relative",
         "line": 152
       },
       {
-        "block_id": "b000079",
+        "block_id": "b000080",
         "label": "verification document",
         "target": "docs/Verification.md",
         "kind": "relative",
         "line": 153
       },
       {
-        "block_id": "b000085",
+        "block_id": "b000086",
         "label": "Apache License 2.0",
         "target": "LICENSE",
         "kind": "relative",
         "line": 160
       },
       {
-        "block_id": "b000090",
+        "block_id": "b000088",
+        "label": "NOTICE",
+        "target": "NOTICE",
+        "kind": "relative",
+        "line": 163
+      },
+      {
+        "block_id": "b000088",
+        "label": "docs/License.md",
+        "target": "docs/License.md",
+        "kind": "relative",
+        "line": 164
+      },
+      {
+        "block_id": "b000093",
         "label": "AGENT.md",
         "target": "AGENT.md",
         "kind": "relative",
-        "line": 167
+        "line": 170
       },
       {
-        "block_id": "b000090",
+        "block_id": "b000093",
         "label": "documentation index",
         "target": "docs/README.md",
         "kind": "relative",
-        "line": 168
+        "line": 171
       },
       {
-        "block_id": "b000090",
+        "block_id": "b000093",
         "label": "agent index",
         "target": "docs/agent-index.json",
         "kind": "relative",
-        "line": 169
+        "line": 172
       }
     ],
     "tables": []
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true
