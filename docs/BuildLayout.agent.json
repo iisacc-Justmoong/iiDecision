@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/BuildLayout.md",
-    "sha256": "57c10e7a9d0c4bc1e30848287fb29807260e471d919a47e0680e94b3cb8838a9",
-    "bytes": 1910,
-    "line_count": 9,
+    "sha256": "4cd4e39edd2f695092f7f2ce0b674887e3a6d77d92f4eaa80c8d3e1a2bc77a42",
+    "bytes": 2110,
+    "line_count": 13,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -86,6 +86,29 @@
       "start_line": 9,
       "end_line": 9,
       "raw": "구성 기본값 검사는 일시적인 `build/production-default-probe`를 만들고 종료 시 정리한다. 다른 프로젝트의 캐시가 참조하는 자료와 사용자 데이터는 정리 전에 확인하고 필요한 경우 `resources/.recovery/`에 보존한다. 과거 `build/` 경로의 검증 기록은 현재 산출물을 의미하지 않는다.\n"
+    },
+    {
+      "id": "b000010",
+      "kind": "heading",
+      "start_line": 10,
+      "end_line": 10,
+      "raw": "# Windows resource workspace verification\n",
+      "level": 1,
+      "title": "Windows resource workspace verification"
+    },
+    {
+      "id": "b000011",
+      "kind": "blank",
+      "start_line": 11,
+      "end_line": 11,
+      "raw": "\n"
+    },
+    {
+      "id": "b000012",
+      "kind": "paragraph",
+      "start_line": 12,
+      "end_line": 13,
+      "raw": "The resource-runner test compares expanded arguments as paths, including mixed\nWindows separators, while still verifying the workspace location and cleanup.\n"
     }
   ],
   "outline": [
@@ -96,6 +119,14 @@
       "title": "빌드와 테스트 리소스",
       "anchor": "빌드와-테스트-리소스",
       "start_line": 1
+    },
+    {
+      "block_id": "b000010",
+      "parent_id": null,
+      "level": 1,
+      "title": "Windows resource workspace verification",
+      "anchor": "windows-resource-workspace-verification",
+      "start_line": 10
     }
   ],
   "indexes": {

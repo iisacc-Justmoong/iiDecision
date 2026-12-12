@@ -7,3 +7,7 @@ Unix의 `install.sh`는 `build/`를 사용하고 기본적으로 `~/.local/SDK/i
 정밀도 oracle은 같은 171개 사례와 기존 오차 기준을 유지한다. 보고서는 iiFileProvider를 통해 테스트별 `resources/.t/` 작업 공간에 생성하고 정상 종료나 예외 후 정리한다. 테스트 도구는 `IIDECISION_TEST_PROVIDER_PYTHON_DIR`로 지정할 수 있는 iiFileProvider Python 어댑터를 사용하지만 iiDecision 공개 라이브러리는 다른 SDK 모듈에 의존하지 않는다. 테스트 프로세스가 강제 종료되면 정리 코드가 실행되지 않을 수 있으므로 남은 작업 공간은 사용 여부를 확인한 뒤 정리한다.
 
 구성 기본값 검사는 일시적인 `build/production-default-probe`를 만들고 종료 시 정리한다. 다른 프로젝트의 캐시가 참조하는 자료와 사용자 데이터는 정리 전에 확인하고 필요한 경우 `resources/.recovery/`에 보존한다. 과거 `build/` 경로의 검증 기록은 현재 산출물을 의미하지 않는다.
+# Windows resource workspace verification
+
+The resource-runner test compares expanded arguments as paths, including mixed
+Windows separators, while still verifying the workspace location and cleanup.
